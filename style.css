@@ -1,14 +1,3 @@
-/*  Colors  */
-:root {
-  --sea: rgb(11, 79, 108);
-  --deep: rgb(6, 40, 61);
-  --sand: rgb(243, 230, 200);
-  --coral: rgb(240, 134, 13);
-  --coral-dark: rgb(194, 67, 31);
-  --ink: rgb(29, 42, 51);
-  --white: rgb(255, 255, 255);
-}
-
 /*  Base  */
 * {
   box-sizing: border-box;
@@ -21,8 +10,8 @@ html {
 body {
   margin: 0;
   font-family: "Nunito", Arial, sans-serif;
-  color: var(--ink);
-  background-color: var(--sand);
+  color: rgb(29, 42, 51);
+  background-color: rgb(243, 230, 200);
   background-image: radial-gradient(rgb(11, 79, 108, 0.07) 1px, rgb(0, 0, 0, 0) 1px);
   background-size: 22px 22px;
   line-height: 1.6;
@@ -32,7 +21,7 @@ h1,
 h2,
 h3 {
   font-family: "Playfair Display", Georgia, serif;
-  color: var(--deep);
+  color: rgb(6, 40, 61);
   line-height: 1.2;
 }
 
@@ -41,12 +30,12 @@ img {
 }
 
 ::selection {
-  background: var(--coral);
-  color: var(--deep);
+  background: rgb(240, 134, 13);
+  color: rgb(6, 40, 61);
 }
 
 a:focus-visible {
-  outline: 3px solid var(--coral);
+  outline: 3px solid rgb(240, 134, 13);
   outline-offset: 3px;
 }
 
@@ -61,8 +50,8 @@ header {
   justify-content: space-between;
   gap: 0.5rem;
   padding: 1rem 1.5rem;
-  background: var(--deep);
-  color: var(--white);
+  background: rgb(6, 40, 61);
+  color: rgb(255, 255, 255);
   box-shadow: 0 2px 14px rgb(0, 0, 0, 0.3);
 }
 
@@ -81,20 +70,20 @@ nav ul {
 }
 
 nav a {
-  color: var(--white);
+  color: rgb(255, 255, 255);
   font-weight: 700;
   text-decoration: none;
   padding: 0.3rem 0.6rem;
   border-radius: 4px;
 
   /* orange highlight */
-  background: linear-gradient(var(--coral), var(--coral)) no-repeat left center / 0% 100%;
+  background: linear-gradient(rgb(240, 134, 13), rgb(240, 134, 13)) no-repeat left center / 0% 100%;
   transition: background-size 0.35s ease, color 0.35s ease, transform 0.25s ease;
 }
 
 nav a:hover,
 nav a.active {
-  color: var(--deep);
+  color: rgb(6, 40, 61);
   background-size: 100% 100%;
 }
 
@@ -104,7 +93,7 @@ nav a:hover {
 
 nav a:focus-visible,
 .btn:focus-visible {
-  outline: 3px solid var(--sand);
+  outline: 3px solid rgb(243, 230, 200);
   outline-offset: 2px;
 }
 
@@ -112,14 +101,14 @@ nav a:focus-visible,
 .hero {
   background:
     linear-gradient(rgb(6, 40, 61, 0.6), rgb(6, 40, 61, 0.6)),
-    url("images/hero.jpg") center / cover var(--sea);
-  color: var(--white);
+    url("images/hero.jpg") center / cover rgb(11, 79, 108);
+  color: rgb(255, 255, 255);
   text-align: center;
   padding: 7rem 1.5rem;
 }
 
 .hero h1 {
-  color: var(--white);
+  color: rgb(255, 255, 255);
   font-size: clamp(2.4rem, 7vw, 4rem);
   margin: 0 0 0.5rem;
   text-shadow: 0 2px 12px rgb(0, 0, 0, 0.4);
@@ -134,8 +123,8 @@ nav a:focus-visible,
 /*  Button  */
 .btn {
   display: inline-block;
-  background: var(--coral);
-  color: var(--deep);
+  background: rgb(240, 134, 13);
+  color: rgb(6, 40, 61);
   font-weight: 700;
   padding: 0.75rem 1.7rem;
   border-radius: 999px;
@@ -146,8 +135,8 @@ nav a:focus-visible,
 }
 
 .btn:hover {
-  background: var(--coral-dark);
-  color: var(--white);
+  background: rgb(194, 67, 31);
+  color: rgb(255, 255, 255);
   transform: translateY(-2px);
   box-shadow: 0 6px 16px rgb(0, 0, 0, 0.25);
 }
@@ -178,7 +167,7 @@ main h2[id] {
 }
 
 main a:not(.btn) {
-  color: var(--sea);
+  color: rgb(11, 79, 108);
   font-weight: 700;
 }
 
@@ -192,7 +181,7 @@ main li {
 }
 
 main li::marker {
-  color: var(--coral);
+  color: rgb(240, 134, 13);
   font-weight: 700;
 }
 
@@ -208,7 +197,7 @@ main li::marker {
   display: flex;
   flex-direction: column;
   padding: 0.7rem 0.7rem 0.3rem;
-  background: var(--white);
+  background: rgb(255, 255, 255);
   border-radius: 4px;
   box-shadow: 0 4px 14px rgb(6, 40, 61, 0.18);
   transition: transform 0.3s, box-shadow 0.3s;
@@ -251,7 +240,7 @@ main li::marker {
 .card h3 {
   margin: 0 0 0.4rem;
   font-size: 1.3rem;
-  color: var(--sea);
+  color: rgb(11, 79, 108);
 }
 
 .card h3 a {
@@ -262,7 +251,7 @@ main li::marker {
 
 .card h3 a:hover {
   text-decoration: underline;
-  text-decoration-color: var(--coral);
+  text-decoration-color: rgb(240, 134, 13);
   text-decoration-thickness: 3px;
   text-underline-offset: 4px;
 }
@@ -307,7 +296,7 @@ table {
   width: 100%;
   min-width: 560px;
   border-collapse: collapse;
-  background: var(--white);
+  background: rgb(255, 255, 255);
 }
 
 th,
@@ -318,8 +307,8 @@ td {
 }
 
 th {
-  background: var(--sea);
-  color: var(--white);
+  background: rgb(11, 79, 108);
+  color: rgb(255, 255, 255);
 }
 
 tbody tr:nth-child(even) {
@@ -344,7 +333,7 @@ tbody tr:hover {
   object-fit: cover;
   margin: 1.5rem 0;
   padding: 0.7rem;
-  background: var(--white);
+  background: rgb(255, 255, 255);
   border-radius: 4px;
   box-shadow: 0 4px 14px rgb(6, 40, 61, 0.18);
   transform: rotate(-0.6deg);
@@ -354,7 +343,7 @@ tbody tr:hover {
   display: grid;
   grid-template-columns: max-content 1fr;
   margin: 1rem 0;
-  background: var(--white);
+  background: rgb(255, 255, 255);
   border-radius: 6px;
   box-shadow: 0 3px 12px rgb(6, 40, 61, 0.15);
   overflow: hidden;
@@ -368,8 +357,8 @@ tbody tr:hover {
 }
 
 .facts dt {
-  background: var(--sea);
-  color: var(--white);
+  background: rgb(11, 79, 108);
+  color: rgb(255, 255, 255);
   font-weight: 700;
 }
 
@@ -389,7 +378,7 @@ tbody tr:hover {
   position: relative;
   display: grid;
   grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
-  background: var(--white);
+  background: rgb(255, 255, 255);
   padding: 0.7rem;
   border-radius: 4px;
   box-shadow: 0 4px 14px rgb(6, 40, 61, 0.18);
@@ -422,13 +411,13 @@ tbody tr:hover {
 }
 
 .island-body h2 a {
-  color: var(--sea);
+  color: rgb(11, 79, 108);
   text-decoration: none;
 }
 
 .island-body h2 a:hover {
   text-decoration: underline;
-  text-decoration-color: var(--coral);
+  text-decoration-color: rgb(240, 134, 13);
   text-decoration-thickness: 3px;
   text-underline-offset: 4px;
 }
@@ -447,7 +436,7 @@ tbody tr:hover {
 .feedback {
   max-width: 720px;
   padding: 1.2rem 1.4rem 1.5rem;
-  background: var(--white);
+  background: rgb(255, 255, 255);
   border-radius: 6px;
   box-shadow: 0 3px 12px rgb(6, 40, 61, 0.15);
 }
@@ -456,7 +445,7 @@ tbody tr:hover {
   display: block;
   margin-bottom: 0.3rem;
   font-weight: 700;
-  color: var(--deep);
+  color: rgb(6, 40, 61);
 }
 
 .feedback textarea {
@@ -466,7 +455,7 @@ tbody tr:hover {
   margin-bottom: 1rem;
   padding: 0.65rem 0.8rem;
   font: inherit;
-  color: var(--ink);
+  color: rgb(29, 42, 51);
   border: 1px solid rgb(201, 187, 152);
   border-radius: 6px;
   resize: vertical;
@@ -482,7 +471,7 @@ tbody tr:hover {
 
 .feedback textarea:focus-visible,
 .feedback button:focus-visible {
-  outline: 3px solid var(--coral);
+  outline: 3px solid rgb(240, 134, 13);
   outline-offset: 2px;
 }
 
@@ -504,7 +493,7 @@ tbody tr:hover {
 .popup-box {
   max-width: 24rem;
   padding: 1.5rem 2rem;
-  background: var(--white);
+  background: rgb(255, 255, 255);
   border-radius: 12px;
   text-align: center;
   box-shadow: 0 10px 30px rgb(0, 0, 0, 0.35);
@@ -514,7 +503,7 @@ tbody tr:hover {
   margin-top: 0;
 }
 
-/*  About page team cards (all three share this design)  */
+/*  About page team card */
 .team-cards {
   display: flex;
   flex-wrap: wrap;
@@ -527,7 +516,7 @@ tbody tr:hover {
   width: 290px;
   padding: 1.6rem 1.3rem;
   text-align: center;
-  background: rgb(255, 255, 255);
+  background: rgb(206, 184, 138);
   border-radius: 12px;
   box-shadow: 0 4px 14px rgb(6, 40, 61, 0.18);
 }
@@ -539,7 +528,7 @@ tbody tr:hover {
   margin: 0 auto 1rem;
   object-fit: cover;
   border-radius: 50%;
-  background: rgb(155, 184, 196);
+  
 }
 
 .team-card h3 {
@@ -664,12 +653,12 @@ html {
 
 /*  Footer  */
 footer {
-  background: var(--deep);
-  color: var(--white);
+  background: rgb(6, 40, 61);
+  color: rgb(255, 255, 255);
   text-align: center;
   padding: 1.2rem;
   font-size: 0.9rem;
-  border-top: 4px solid var(--coral);
+  border-top: 4px solid rgb(240, 134, 13);
 }
 
 footer p {
